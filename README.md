@@ -1,11 +1,15 @@
 # RADIM Explorer
 
+[![Open the app in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://radim-app.streamlit.app/)
+
+## [Open RADIM Explorer: https://radim-app.streamlit.app/](https://radim-app.streamlit.app/)
+
 Reference implementation and web interface for the **Ranked Additive Difference Importance Method
 (RADIM)**, a procedure for criterion weighting and evaluation of alternatives with mixed numerical and
 qualitative data.
 
 The package reproduces every table of numerical results in the associated manuscript
-(Section 3 and Appendices A–B).
+(Section 3 and Appendices A–B). The calculation code has no user-interface dependencies.
 
 ## Installation
 
@@ -16,6 +20,8 @@ pip install -r requirements.txt
 Python 3.10 or later is required.
 
 ## Web interface
+
+The application is available online at <https://radim-app.streamlit.app/>. To run it locally:
 
 ```bash
 streamlit run app.py
