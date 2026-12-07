@@ -5,7 +5,7 @@ Reference implementation and web interface for the **Ranked Additive Difference 
 qualitative data.
 
 The package reproduces every table of numerical results in the associated manuscript
-(Section 3 and Appendices A–B). The calculation code has no user-interface dependencies.
+(Section 3 and Appendices A–B).
 
 ## Installation
 
